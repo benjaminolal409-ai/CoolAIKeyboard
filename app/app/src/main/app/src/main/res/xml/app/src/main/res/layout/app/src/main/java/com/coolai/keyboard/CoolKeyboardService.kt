@@ -27,7 +27,7 @@ class CoolKeyboardService : InputMethodService() {
     private var currentTheme = 0 
     
     // YOUR GROQ API KEY IS ALREADY INSERTED HERE
-    private val GROQ_API_KEY = "Bearer gsk_NtLbf6vVinFr8OxxkeXiWGdyb3EhMfbOlxE6enuSOZWckW"
+    private val GROQ_API_KEY = "Bearer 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"
 
     private val retrofit = Retrofit.Builder()
         .baseUrl("https://api.groq.com/openai/v1/") // Correct URL for Groq
