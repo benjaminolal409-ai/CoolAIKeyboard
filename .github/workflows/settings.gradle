@@ -1,0 +1,2 @@
+rootProject.name = "CoolAIKeyboard"
+include ':app'
